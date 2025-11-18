@@ -29,6 +29,7 @@ This ranking is based on the feedback from the **[Programación en Español](htt
 | 13   | [Abyss Theme](https://marketplace.visualstudio.com/items?itemName=gerane.Theme-Abyss)                  | 1           |
 | 14   | [Polykai](https://vscodethemes.com/e/adamgraham.polykai-theme/polykai)                                 | 1           |
 | 15   | [Enfocado](https://marketplace.visualstudio.com/items?itemName=wuelnerdotexe.vscode-enfocado)          | 1           |
+| 16   | [Bearded Theme](https://marketplace.visualstudio.com/items?itemName=BeardedBear.beardedtheme)          | 1           |
 
 > 🗓️ This list will be updated regularly based on new community responses.
 
